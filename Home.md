@@ -14,6 +14,8 @@ Ajouter le fichier en .xml et le war
 
 `vi default-ssl.conf`
 
+`cd /var/www` pour toutes les redirections
+
 ## OVH manager
 
 Ajout du sous-domaine showcase.smarttle.fr qui pointe vers l'IP de dev02a (type A)
