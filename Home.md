@@ -20,6 +20,12 @@ Ajout du sous-domaine showcase.smarttle.fr qui pointe vers l'IP de dev02a (type 
 
 ## Mysql
 
+`https://178.32.153.96/MySqlAdmin/`
+
+smarttlemysql/2xmpc
+
+
+
 
 
 
