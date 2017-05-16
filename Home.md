@@ -12,6 +12,16 @@
 
 `vi default-ssl.conf`
 
+## OVH manager
+
+Ajout du sous-domaine showcase.smarttle.fr qui pointe vers l'IP de dev02a
+
+## Mysql
+
+
+
+
+
 
 
 
