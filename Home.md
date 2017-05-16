@@ -14,7 +14,7 @@
 
 ## OVH manager
 
-Ajout du sous-domaine showcase.smarttle.fr qui pointe vers l'IP de dev02a
+Ajout du sous-domaine showcase.smarttle.fr qui pointe vers l'IP de dev02a (type A)
 
 ## Mysql
 
