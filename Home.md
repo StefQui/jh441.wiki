@@ -12,7 +12,9 @@ Ajouter le fichier en .xml et le war
 
 `cd /etc/apache2/sites-available`
 
-`vi default-ssl.conf`
+`vi default-ssl.conf` pour les redirections pour le port 443
+
+`vi 000-default.conf` pour les redirections pour le port 80
 
 `cd /var/www` pour toutes les redirections
 
