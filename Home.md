@@ -6,6 +6,8 @@
 
 `cd /opt/jetty`
 
+Ajouter le fichier en .xml et le war
+
 ## Apache
 
 `cd /etc/apache2/sites-available`
